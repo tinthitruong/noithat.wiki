@@ -8,7 +8,7 @@ Cách lập và quy trình được lập ra sao? Doanh nghiệp tư vấn môi 
 
 Đề án bảo vệ môi trường là gì? Tại sao phải lập đề án này?
 
-Đề án bảo vệ môi trường thực sự là 1 mẫu thủ tục Hồ sơ pháp lý mà những đơn vị môi trường bắt buộc tiến hành lập bổ sung sau khi đã bắt đầu đi vào hoạt động chế tạo, kinh doanh mà chưa có được báo cáo để nghiệm thu những ảnh hưởng môi trường ĐTM hoặc lên bản [kế hoạch bảo vệ môi trường](http://moitruonglighthouse.com/quy-trinh-lap-ke-hoach-bao-ve-moi-truong-moi-truong-lighthouse.html) theo đúng quy định từ Pháp luật.
+Đề án bảo vệ môi trường thực sự là 1 mẫu thủ tục Hồ sơ pháp lý mà những đơn vị môi trường bắt buộc tiến hành lập bổ sung sau khi đã bắt đầu đi vào hoạt động chế tạo, kinh doanh mà chưa có được báo cáo để nghiệm thu những ảnh hưởng môi trường ĐTM hoặc lên bản [kế hoạch bảo vệ môi trường](http://moitruonglighthouse.com/ke-hoach-bao-ve-moi-truong.html) theo đúng quy định từ Pháp luật.
 
 
 ![](http://moitruonglighthouse.com/wp-content/uploads/2016/11/De-an-moi-truong-chi-tiet.png)
