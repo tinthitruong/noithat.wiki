@@ -1,11 +1,9 @@
 Chỉ dẫn lập bản kế hoạch bảo vệ môi trường theo kiến nghị
 
-Vậy lập bản kế hoạch bảo vệ môi trường là gì ? Loại hồ sơ này mang thay đổi gì so với mẫu hồ sơ bản cam kết bảo vệ môi trường cũ trước đó hay ko? Dựa vào luật bảo vệ môi trường 2014, Nghị định số 18/2015/NĐ-CP trong đó có đề cập đến sự thay đổi về tên gọi của mẫu hồ sơ môi trường cam kết bảo vệ môi trường này thành bản kế hoạch bảo vệ môi trường. 
+Vậy lập [bản kế hoạch bảo vệ môi trường](http://moitruonglighthouse.com/ke-hoach-bao-ve-moi-truong.html) là gì ? Loại hồ sơ này mang thay đổi gì so với mẫu hồ sơ bản cam kết bảo vệ môi trường cũ trước đó hay ko? Dựa vào luật bảo vệ môi trường 2014, Nghị định số 18/2015/NĐ-CP trong đó có đề cập đến sự thay đổi về tên gọi của mẫu hồ sơ môi trường cam kết bảo vệ môi trường này thành bản kế hoạch bảo vệ môi trường. 
 Theo dõi viết dưới đây để nắm bắt rõ thêm về vấn đề này nhé.
 
 Tiến hành khảo sát về kế hoạch bảo vệ môi trường
-
-
 
 Từ khi bản cam kết bảo vệ môi trường này được thay đổi thành bản kế hoạch bảo vệ môi trường thì công ty đã nhận được đông đảo các câu hỏi xoay quanh tới các vấn đề khảo sát hồ sơ môi trường mới này. Dưới đây là một số câu hỏi mà chúng tôi đã thống kê và giải đáp rõ hơn.
 
@@ -29,7 +27,7 @@ Kế hoạch bảo vệ môi trường là gì ? Vì sao phải lập kế hoạ
 
 - Đây là mẫu hồ sơ pháp lý mang tính ràng buộc trách nhiệm giữa công ty đối với cơ quan môi trường và là một quá trình phân tích, đánh giá và dự báo những ảnh hưởng đến môi trường của dự án trong giai đoạn thực hiện và hoạt động dự án. Từ ấy doanh nghiệp có thể đề xuất được những giải pháp phù hợp nhất để bảo vệ môi trường trong từng giai đoạn hoạt động cũng như quá trình thi công các công trình lớn, nhỏ.
 
-Khái quát về quy trình lập báo cáo đánh giá tác động môi trường dtm cho hoạt động sản xuất trước khi lập kế hoạch bảo vệ môi trường.
+Khái quát về quy trình lập [báo cáo đánh giá tác động môi trường dtm](http://moitruonglighthouse.com/huong-dan-lam-bao-cao-danh-gia-tac-dong-moi-truong-dtm.html) cho hoạt động sản xuất trước khi lập kế hoạch bảo vệ môi trường.
 
 
 
@@ -154,7 +152,7 @@ Trách nhiệm của cơ quan có thẩm quyền xác nhận kế hoạch bảo 
 
 Trường hợp mà doanh nghiệp sở hữu nhu cầu lập kế hoạch bảo vệ môi trường, hãy liên hệ ngay cùng chúng tôi theo thông tin dưới đây để được cung cấp và tư vấn miễn phí.
 
-Xem thêm: http://moitruonglighthouse.com/huong-dan-lam-bao-cao-danh-gia-tac-dong-moi-truong-dtm.html
+Xem thêm: [http://moitruonglighthouse.com/huong-dan-lam-bao-cao-danh-gia-tac-dong-moi-truong-dtm.html](http://moitruonglighthouse.com/huong-dan-lam-bao-cao-danh-gia-tac-dong-moi-truong-dtm.html)
 
 CÔNG TY TNHH MTV MÔI TRƯỜNG LIGHTHOUSE
 
